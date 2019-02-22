@@ -19,4 +19,4 @@
 -h5py เป็นโมดูลที่ใช้เพื่อบันทึกอาเรย์ numpy เป็นไฟล์ hdf5(h5)
 ### 8.ไลบารี่ keras 
 -Keras คือ deep learning library สำหรับ python ใช้สำหรับการเทรนโมเดลและการทำงานต่างๆที่เกี่ยวกับdeep learning และAi 
-Kerasเป็นไลบรารี่ที่มีประสิทธิสูงในการรันโมเดลเนื่องจาก back-endของkeras มีทั้ว tensorflow และ theanoซึ่งจัดเป็น deep-learning library ที่สมรรถนะสูงทั้งคู่จึงทำให้keras มีประสิทธิภาพสูงตาม
+Kerasเป็นไลบรารี่ที่มีประสิทธิสูงในการรันโมเดลเนื่องจาก back-endของkeras มีทั้ง tensorflow และ theanoซึ่งจัดเป็น deep-learning library ที่สมรรถนะสูงทั้งคู่จึงทำให้keras มีประสิทธิภาพสูงตาม
