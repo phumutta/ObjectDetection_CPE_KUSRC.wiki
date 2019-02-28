@@ -1,13 +1,13 @@
 ## การออกแบบ
 
-![](https://www.img.in.th/images/e8443f7067a95d61423cb0ebe6a1762e.png)
+![](https://www.img.in.th/images/1a91bf74fdff53f46c46929bdcd3d18d.png)
 
 ### 1.การออกแบบหน้าตาอินเตอร์เฟส 
-   1.แสดงหน้าจอwebcam
+   1.ปุ่มเปิดcamera 
 
-   2.ปุ่มเปิดcamera
+   2.ปุ่มปิดcamera
 
-   3.ปุ่มปิดcamera
+   3.แสดงหน้าจอwebcam
 
    4.เลือกobjectที่จะทำการdetec
 
