@@ -1,6 +1,6 @@
 ## การออกแบบ
 
-![](https://www.img.in.th/images/1a91bf74fdff53f46c46929bdcd3d18d.png)
+![](https://www.img.in.th/images/a594ab7601bad370f7f75ef970991120.png)
 
 ### 1.การออกแบบหน้าตาอินเตอร์เฟส 
    1.ปุ่มเปิดcamera 
