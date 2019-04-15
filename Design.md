@@ -38,7 +38,9 @@
 ![](https://www.img.in.th/images/1a522bc38c60bba0400def4e96ffa555.png)
 จากนั้นทำการสร้างClass ขึ้นมาเพื่อเรียกใช้งานโปรแกรมโดยที่ลักษณะดังนี้
 ![](https://www.img.in.th/images/ef8a466e4dc32d350350a9cb831cfe90.png)
-จากนั้นทำการเรียกใช้ผ่านmain
+
+จากนั้นทำการเรียกใช้ผ่านฟังก์ชันmainที่เราได้สร้างไว้
+
 ![](https://www.img.in.th/images/bc46b324b5b09314152a7d4465ffc695.png)
 
 
