@@ -25,7 +25,7 @@
 ![](https://sv1.picz.in.th/images/2019/04/25/wfWNnt.png)
 จากการที่ได้ทดสอบ Person ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 85.6%
 
-สรุป จากการทดสอบ person ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec person ได้แม่นยำที่สุด
+สรุป จากการทดสอบ person ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detect person ได้แม่นยำที่สุด
 
 ***
 
@@ -56,7 +56,7 @@
 
 เพราะ ในโมเดล YOLO TINY ไม่สามารถ Detec Cell Phone ได้ 
 
-สรุป จากการทดสอบ Cell Phone ทั้ง 3 โมเดล พบว่าโมเดล RESET ทำการ Detec Cell Phone ได้แม่นยำที่สุด
+สรุป จากการทดสอบ Cell Phone ทั้ง 3 โมเดล พบว่าโมเดล RESET ทำการ Detect Cell Phone ได้แม่นยำที่สุด
 
 ***
 ### ทดสอบ Bottle
@@ -84,4 +84,32 @@
 ![](https://sv1.picz.in.th/images/2019/04/25/wfoIgk.png)
 จากการที่ได้ทดสอบ Bottle ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 48.0%
 
-สรุป จากการทดสอบ Bottle ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec Bottle ได้แม่นยำที่สุด
+สรุป จากการทดสอบ Bottle ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detect Bottle ได้แม่นยำที่สุด
+
+***
+### ทดสอบ Cup
+ทดสอบ Cup โมเดล YOLO V3
+![](https://sv1.picz.in.th/images/2019/04/25/wfPslN.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfP2vV.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfP87g.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfPHgW.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfPXF1.png)
+จากการที่ได้ทดสอบ Cup ในโมเดล YOLO V3 ได้ค่าเฉลี่ยความแม่นยำ 87.8%
+
+ทดสอบ Cup โมเดล RESNET
+![](https://sv1.picz.in.th/images/2019/04/25/wfszfZ.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfsfSt.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfshge.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfskCl.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfs3Ik.png)
+จากการที่ได้ทดสอบ Cup ในโมเดล RESNET ได้ค่าเฉลี่ยความแม่นยำ 66.6%
+
+ทดสอบ Cup โมเดล YOLO TINY
+![](https://sv1.picz.in.th/images/2019/04/25/wfs5oy.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfsbh9.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfslVb.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfsDYf.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfsPuq.png)
+จากการที่ได้ทดสอบ Cup ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 78.4%
+
+สรุป จากการทดสอบ Cup ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detect Cup ได้แม่นยำที่สุด
