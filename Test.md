@@ -59,3 +59,29 @@
 สรุป จากการทดสอบ Cell Phone ทั้ง 3 โมเดล พบว่าโมเดล RESET ทำการ Detec Cell Phone ได้แม่นยำที่สุด
 
 ***
+### ทดสอบ Bottle
+ทดสอบ Bottle โมเดล YOLO V3
+![](https://sv1.picz.in.th/images/2019/04/25/wfjvM0.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfjJwu.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfjeJI.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wflWYl.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wflY1N.png)
+จากการที่ได้ทดสอบ Bottle ในโมเดล YOLO V3 ได้ค่าเฉลี่ยความแม่นยำ 81.6%
+
+ทดสอบ Bottle โมเดล RESNET
+![](https://sv1.picz.in.th/images/2019/04/25/wflsze.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wflCnk.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wflXbS.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfled1.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wflmKy.png)
+จากการที่ได้ทดสอบ Bottle ในโมเดล RESNET ได้ค่าเฉลี่ยความแม่นยำ 73.9%
+
+ทดสอบ Bottle โมเดล YOLO TINY
+![](https://sv1.picz.in.th/images/2019/04/25/wfoGvI.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfoLBP.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfoeqt.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfoF7l.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfoIgk.png)
+จากการที่ได้ทดสอบ Bottle ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 48.0%
+
+สรุป จากการทดสอบ Bottle ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec Bottle ได้แม่นยำที่สุด
