@@ -113,3 +113,33 @@
 จากการที่ได้ทดสอบ Cup ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 78.4%
 
 สรุป จากการทดสอบ Cup ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detect Cup ได้แม่นยำที่สุด
+
+***
+### ทดสอบ Motorcycle
+ทดสอบ Motorcycle โมเดล YOLO V3
+![](https://sv1.picz.in.th/images/2019/04/25/wfCwUQ.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfCXFl.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfCIgn.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfu459.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfukCa.png)
+จากการที่ได้ทดสอบ Motorcycle ในโมเดล YOLO V3 ได้ค่าเฉลี่ยความแม่นยำ 77.6%
+
+ทดสอบ Motorcycle โมเดล RESNET
+![](https://sv1.picz.in.th/images/2019/04/25/wfuARS.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfuPun.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfusMg.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfuuD2.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfu6L1.png)
+จากการที่ได้ทดสอบ Motorcycle ในโมเดล RESNET ได้ค่าเฉลี่ยความแม่นยำ 97.5%
+
+ทดสอบ Motorcycle โมเดล YOLO TINY
+![](https://sv1.picz.in.th/images/2019/04/25/wfuvMa.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfuLAz.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfueL8.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfuFO0.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfuIXu.png)
+จากการที่ได้ทดสอบ Motorcycle ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 60.6%
+
+สรุป จากการทดสอบ Motorcycle ทั้ง 3 โมเดล พบว่าโมเดล RESNET ทำการ Detect Motorcycle ได้แม่นยำที่สุด
+
+***
