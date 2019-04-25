@@ -1,5 +1,6 @@
 # Test Object Detection
 
+### ทดสอบ Person
 ทดสอบ Person โมเดล YOLO V3
 ![](https://sv1.picz.in.th/images/2019/04/25/wBMtYf.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wBM1uq.png)
@@ -23,7 +24,9 @@
 ![](https://sv1.picz.in.th/images/2019/04/25/wfWzzI.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfWNnt.png)
 จากการที่ได้ทดสอบ Person ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 85.6%
+จากการทดสอบ person ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec person ได้แม่นยำที่สุด
 
+### ทดสอบ Cell Fhone
 ทดสอบ Cell Fhone โมเดล YOLO V3
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOdiy.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfO0uD.png)
