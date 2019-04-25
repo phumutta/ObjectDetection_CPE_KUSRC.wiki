@@ -143,3 +143,29 @@
 สรุป จากการทดสอบ Motorcycle ทั้ง 3 โมเดล พบว่าโมเดล RESNET ทำการ Detect Motorcycle ได้แม่นยำที่สุด
 
 ***
+### ทดสอบ Car
+ทดสอบ Car โมเดล YOLO V3
+![](https://sv1.picz.in.th/images/2019/04/25/wfno2n.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfnDFg.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfnPtW.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfn2G1.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfnuBy.png)
+จากการที่ได้ทดสอบ Car ในโมเดล YOLO V3 ได้ค่าเฉลี่ยความแม่นยำ 90.6%
+
+ทดสอบ Car โมเดล RESNET
+![](https://sv1.picz.in.th/images/2019/04/25/wfnMCP.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfr0te.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfr7ol.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfrSJk.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfrzfv.png)
+จากการที่ได้ทดสอบ Car ในโมเดล RESNET ได้ค่าเฉลี่ยความแม่นยำ 90.3%
+
+ทดสอบ Car โมเดล YOLO TINY
+![](https://sv1.picz.in.th/images/2019/04/25/wfrtDW.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfrKh1.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfrZ5y.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfrxub.png)
+![](https://sv1.picz.in.th/images/2019/04/25/wfr5Dq.png)
+จากการที่ได้ทดสอบ Car ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 67.8%
+
+สรุป จากการทดสอบ Car ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detect Car ได้แม่นยำที่สุด
