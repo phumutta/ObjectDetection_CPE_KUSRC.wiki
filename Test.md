@@ -25,7 +25,7 @@
 ![](https://sv1.picz.in.th/images/2019/04/25/wfWNnt.png)
 จากการที่ได้ทดสอบ Person ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 85.6%
 
-จากการทดสอบ person ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec person ได้แม่นยำที่สุด
+สรุป จากการทดสอบ person ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec person ได้แม่นยำที่สุด
 
 ***
 
@@ -53,4 +53,9 @@
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOFeI.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOM3P.png)
 จากการที่ได้ทดสอบ Cell Phone ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 0%
+
 เพราะ ในโมเดล YOLO TINY ไม่สามารถ Detec Cell Phone ได้ 
+
+สรุป จากการทดสอบ Cell Phone ทั้ง 3 โมเดล พบว่าโมเดล RESET ทำการ Detec Cell Phone ได้แม่นยำที่สุด
+
+***
