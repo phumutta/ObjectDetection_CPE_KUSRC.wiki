@@ -24,30 +24,33 @@
 ![](https://sv1.picz.in.th/images/2019/04/25/wfWzzI.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfWNnt.png)
 จากการที่ได้ทดสอบ Person ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 85.6%
+
 จากการทดสอบ person ทั้ง 3 โมเดล พบว่าโมเดล YOLO V3 ทำการ Detec person ได้แม่นยำที่สุด
 
-### ทดสอบ Cell Fhone
-ทดสอบ Cell Fhone โมเดล YOLO V3
+***
+
+### ทดสอบ Cell Phone
+ทดสอบ Cell Phone โมเดล YOLO V3
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOdiy.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfO0uD.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfO7M9.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOYwJ.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOT60.png)
-จากการที่ได้ทดสอบ Cell Fhone ในโมเดล YOLO V3 ได้ค่าเฉลี่ยความแม่นยำ 78.2%
+จากการที่ได้ทดสอบ Cell Phone ในโมเดล YOLO V3 ได้ค่าเฉลี่ยความแม่นยำ 78.2%
 
-ทดสอบ Cell Fhone โมเดล RESNET
+ทดสอบ Cell Phone โมเดล RESNET
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOO1V.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfObAQ.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOjeS.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOrAJ.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfO8eb.png)
-จากการที่ได้ทดสอบ Cell Fhone ในโมเดล RESNET ได้ค่าเฉลี่ยความแม่นยำ 78.4%
+จากการที่ได้ทดสอบ Cell Phone ในโมเดล RESNET ได้ค่าเฉลี่ยความแม่นยำ 78.4%
 
-ทดสอบ Cell Fhone โมเดล YOLO TINY
+ทดสอบ Cell Phone โมเดล YOLO TINY
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOed0.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOmKu.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOyPZ.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOFeI.png)
 ![](https://sv1.picz.in.th/images/2019/04/25/wfOM3P.png)
-จากการที่ได้ทดสอบ Cell Fhone ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 0%
-เพราะ ในโมเดล YOLO TINY ไม่สามารถ Detec Cell Fhone ได้ 
+จากการที่ได้ทดสอบ Cell Phone ในโมเดล YOLO TINY ได้ค่าเฉลี่ยความแม่นยำ 0%
+เพราะ ในโมเดล YOLO TINY ไม่สามารถ Detec Cell Phone ได้ 
