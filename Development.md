@@ -20,4 +20,7 @@
 ![](https://www.img.in.th/images/1ee3cb0769600fea9745af5af13fc73b.png)
 จากนั้นเราได้ทำการศึกษาเกี่ยวกับlistwidgetที่ใช้ในการแสดงIconที่ใช้ในการแสดงผลลัพธ์จากการsaveรูปแล้วแสดงผลลัพธ์และเพิ่มปุ่มในการแสดงsaveรูปภาพโดยปุ่มทั้งหมดที่ใช้คือ pushbotton แล้วในส่วนของในการแสดงผลในได้ใช้ listwidget โดยที่หน้าตาแบบนี้
 ![](https://www.img.in.th/images/1c8b65a74d159726d7ddf27c25e936e0.png)
+จากนั้นเราได้มีการเพิ่มhintเข้าไปเพื่อเป็นคำแนะนำให้กับผู้ใช้งานเพื่อบอกSpeedของmodel
+![](https://www.img.in.th/images/71cfcaa61b6b4ce360f9bd011023b75d.png)
+
 
