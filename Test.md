@@ -1,5 +1,20 @@
 # Test Object Detection
 
+| ทดสอบประเภท   | ทดสอบโมเดล   | % เฉลี่ย ความแม่นยำ |
+| :---: | :---: | :---: |
+| Person        | YOLO V3       | 99.8%         |
+| Person        | RESNET        | 97.5%         |
+| Person        | YOLO TINY     | 85.6%         |
+| Cell Phone    | YOLO V3       | 78.2%         |
+| Cell Phone    | RESNET        | 78.4%         |
+| Cell Phone    | YOLO TINY     | 0%            |
+
+
+
+
+
+***
+
 ### ทดสอบ Person
 ทดสอบ Person โมเดล YOLO V3
 ![](https://sv1.picz.in.th/images/2019/04/25/wBMtYf.png)
