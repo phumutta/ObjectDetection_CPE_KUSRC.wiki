@@ -1,1 +1,11 @@
-Welcome to the ObjectDetection_CPE_KUSRC wiki!
+โครงงานวิชา
+ชื่อโครงงาน
+
+ผู้จัดทำ
+
+1
+2
+
+อาจารย์ที่...
+
+ปีการศึกษา....
