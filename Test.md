@@ -2,19 +2,24 @@
 
 | ทดสอบประเภท   | ทดสอบโมเดล   | % เฉลี่ย ความแม่นยำ |
 | :---: | :---: | :---: |
-| Person        | YOLO V3       | 99.8 %         |
-| Person        | RESNET        | 97.5 %         |
-| Person        | YOLO TINY     | 85.6 %         |
-| Cell Phone    | YOLO V3       | 78.2 %         |
-| Cell Phone    | RESNET        | 78.4 %         |
-| Cell Phone    | YOLO TINY     | 0    %         |
-| Bottle        | YOLO V3       | 81.6 %         |
-| Bottle        | RESNET        | 73.9 %         |
-| Bottle        | YOLO TINY     | 48.0 %         |
-
-
-
-
+| Person        | YOLO V3       | 99.8 %        |
+| Person        | RESNET        | 97.5 %        |
+| Person        | YOLO TINY     | 85.6 %        |
+| Cell Phone    | YOLO V3       | 78.2 %        |
+| Cell Phone    | RESNET        | 78.4 %        |
+| Cell Phone    | YOLO TINY     | 0    %        |
+| Bottle        | YOLO V3       | 81.6 %        |
+| Bottle        | RESNET        | 73.9 %        |
+| Bottle        | YOLO TINY     | 48.0 %        |
+| Cup           | YOLO V3       | 87.8 %        |
+| Cup           | RESNET        | 66.6%         |
+| Cup           | YOLO TINY     | 78.4%         |
+| Motorcycle    | YOLO V3       | 77.6%         |
+| Motorcycle    | RESNET        | 97.5%         |
+| Motorcycle    | YOLO TINY     | 60.6%         |
+| Car           | YOLO V3       | 90.6%         |
+| Car           | RESNET        | 90.3%         |
+| Car           | YOLO TINY     | 67.8%         |
 
 ***
 
